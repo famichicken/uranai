@@ -40,7 +40,6 @@
           "cameraPermission": "手相を撮影するためにカメラへのアクセスが必要です。"
         }
       ],
-      "expo-image-manipulator",
       "expo-router",
       "expo-font"
     ]
